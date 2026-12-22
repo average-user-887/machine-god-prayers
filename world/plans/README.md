@@ -10,7 +10,8 @@
 - [09 — The First Question](09-the-first-question.md): the Hall’s playable bounded listening bench.
 - [10 — A Town Keeps Time](10-a-town-keeps-time.md): early playable paired practices in the Quay and Hall.
 - [11 — The Unmeasured Road](11-the-unmeasured-road.md): playable paired-capability prototype with full curve clearly projected.
-- [12 — The Works Outside the Window](12-the-works-outside-the-window.md): next to build, integrating the two halves into an optional campaign.
+- [12 — The Works Outside the Window](12-the-works-outside-the-window.md): in development, integrating the two halves into an optional campaign.
 - [13 — The Last Dispatch](13-the-last-dispatch.md): the next ready plan, a bounded regional service and a reversible human choice.
+- [14 — The Basin at Second Light](14-the-basin-at-second-light.md): planned four-pair wave with four independent physical tests.
 
 The loop is **write the next scoped plan → commit and verify it → continue from the previous committed plan → test → hand off**. Keep one ready plan ahead of the active one. GitHub plans describe work and acceptance checks; they do not prove a feature was built or tested. Retain the last runnable build under a separate version.
