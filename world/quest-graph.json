@@ -1,0 +1,46 @@
+{
+  "schema": "common-peace.quest-graph.draft.v1",
+  "status": "design-only",
+  "entry_policy": "Independent region starts; field tools and local fallback are reachable without visiting another region.",
+  "observation_kinds": ["seen", "reported", "predicted", "received", "unknown"],
+  "authority_states": ["not-granted", "scoped", "revoked", "expired"],
+  "sites": [
+    {
+      "id": "second-impressions",
+      "entries": ["clinic-platform", "market-aisle", "print-bench"],
+      "local_evidence": ["alignment-points", "market-grant", "clinic-grant", "access-witnesses"],
+      "resolutions": [
+        {"id": "board-and-timed-window", "requires": ["alignment-points", "market-grant", "clinic-grant", "access-witnesses"], "visible_cost": "one stall relocates for a shift"},
+        {"id": "staffed-paper-clearance", "requires": ["market-grant", "clinic-grant", "access-witnesses"], "visible_cost": "two people must keep the platform watch"}
+      ]
+    },
+    {
+      "id": "traveling-nave",
+      "entries": ["tide-house", "music-loft", "clinic-ramp", "quay"],
+      "local_evidence": ["present-depth", "load-envelope", "abort-site", "arrival-witness"],
+      "resolutions": [
+        {"id": "move-ramp-and-truss", "requires": ["present-depth", "load-envelope", "abort-site", "arrival-witness"], "visible_cost": "bell stays behind this tide"},
+        {"id": "move-ramp-and-bell", "requires": ["present-depth", "load-envelope", "abort-site", "arrival-witness"], "visible_cost": "venue needs an approved interim shelter"},
+        {"id": "defer-with-shore-clinic", "requires": ["arrival-witness"], "visible_cost": "temporary clinic has reduced capacity"}
+      ]
+    },
+    {
+      "id": "quiet-latitude",
+      "entries": ["warm-refuge", "observation-shack", "raised-landing"],
+      "local_evidence": ["position-mark", "charge-envelope", "alignment-target", "receiver-loopback", "no-readback"],
+      "resolutions": [
+        {"id": "verify-and-transmit", "requires": ["position-mark", "charge-envelope", "alignment-target", "receiver-loopback"], "visible_cost": "consume the discretionary observation window, not the heat reserve"},
+        {"id": "report-unknown", "requires": ["no-readback"], "visible_cost": "the conservation hearing keeps the cause unresolved"}
+      ]
+    },
+    {
+      "id": "thirst-ledger",
+      "entries": ["cistern-stairs", "rain-roof", "ferry-slip", "school"],
+      "local_evidence": ["tank-calibration", "actual-dip", "witness-slips", "revised-allowance"],
+      "resolutions": [
+        {"id": "partial-transfer", "requires": ["tank-calibration", "actual-dip", "witness-slips", "revised-allowance"], "visible_cost": "remaining demand stays visible in the ledger"},
+        {"id": "repair-and-defer", "requires": ["tank-calibration", "actual-dip"], "visible_cost": "discretionary use is delayed until a fresh witnessed reading"}
+      ]
+    }
+  ]
+}

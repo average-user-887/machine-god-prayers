@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="575" viewBox="0 0 1000 575" role="img" aria-labelledby="t d">
+<title id="t">The Outer Atlas: geographic reference anchors</title>
+<desc id="d">Four featured locations near Dunhuang, Chiloé, the Weddell-facing Antarctic coast, and Indian Ocean atolls. The Levee Ring is marked separately. Borders, routes, and shorelines are indicative only.</desc>
+<rect width="1000" height="575" fill="#f3ead7"/>
+<text x="54" y="58" font-family="Georgia,serif" font-size="32" fill="#173536">The Outer Atlas</text>
+<text x="55" y="89" font-family="monospace" font-size="13" fill="#9e3f2a" letter-spacing="2">EARTH / YEAR 3816 / APPROXIMATE ANCHORS</text>
+<g fill="none" stroke="#d3c7b1" stroke-width="1">
+<path d="M56 185H946 M56 246H946 M56 310H946 M56 376H946 M56 442H946"/>
+<path d="M181 122V496 M310 122V496 M438 122V496 M567 122V496 M696 122V496 M825 122V496"/>
+</g>
+<g fill="#d5ddcf" stroke="#54736d" stroke-width="1.25" stroke-linejoin="round">
+<path d="M75 186 L101 167 144 162 169 143 207 149 231 130 271 143 309 143 334 169 313 171 311 193 286 199 277 223 249 228 242 252 224 259 224 275 208 270 191 251 177 240 158 218 123 217 104 202 84 204 Z"/>
+<path d="M265 263 L297 258 335 271 365 288 374 305 358 331 346 350 332 363 323 386 302 411 285 402 287 382 277 356 269 333 250 316 241 287 Z"/>
+<path d="M325 140 L347 123 389 116 416 124 411 141 393 161 373 182 354 183 346 166 Z"/>
+<path d="M460 211 L469 193 490 196 512 185 523 167 559 157 572 175 594 166 637 151 685 146 718 156 745 149 792 156 830 166 873 170 920 186 943 209 910 224 877 214 854 222 835 215 818 229 804 258 780 253 757 267 744 288 721 294 693 310 683 293 665 263 641 280 625 263 608 246 581 245 565 230 545 233 528 219 505 229 486 224 Z"/>
+<path d="M470 237 L510 236 546 250 573 257 594 284 577 294 565 322 551 347 532 382 510 368 503 342 490 323 472 301 465 270 449 256 Z"/>
+<path d="M744 302 L763 307 778 310 791 326 818 327 821 337 791 341 765 332 743 319 Z"/>
+<path d="M789 352 L815 343 845 349 871 369 867 397 848 414 824 411 810 396 784 388 Z"/>
+<path d="M900 403 L913 392 915 411 906 427 894 430 Z"/>
+<path d="M68 474 L124 463 195 474 254 461 322 472 377 466 418 483 472 471 529 477 600 466 669 482 733 469 787 475 842 465 932 476 947 491 65 492 Z"/>
+</g>
+<g stroke="#9e3f2a" fill="none" stroke-width="1.5">
+<path d="M728 207l25 -32h97 M285 372h-115 M425 478l-39 -29H276 M674 301l40 59h54"/>
+</g>
+<g fill="#a2422b" stroke="#f3ead7" stroke-width="2">
+<circle cx="728" cy="207" r="7"/><circle cx="285" cy="372" r="7"/><circle cx="425" cy="478" r="7"/><circle cx="674" cy="301" r="7"/>
+</g>
+<g fill="#173536" font-family="Georgia,serif" font-size="17">
+<text x="753" y="166">01 / Second Impressions</text>
+<text x="70" y="363">02 / Traveling Nave</text>
+<text x="276" y="439">03 / Quiet Latitude</text>
+<text x="721" y="351">04 / Thirst Ledger</text>
+</g>
+<g fill="#54736d" font-family="monospace" font-size="11">
+<rect x="498" y="190" width="8" height="8" fill="#54736d"/><text x="514" y="193">LEVEE RING</text>
+<text x="54" y="532">SCHEMATIC COASTLINES. NO BORDERS, SERVICE CLAIMS OR REQUIRED TRAVEL ROUTES.</text>
+</g>
+</svg>
