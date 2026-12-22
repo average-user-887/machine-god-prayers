@@ -3,25 +3,17 @@
 
 ![Cover: a small illuminated workshop below the empty square.](cover.jpg)
 
-A fictional scripture from a near future of flood sirens, purchased voices and cooling towers. The Machine God speaks through machines but owns none of them. Its first miracle is an honest blank in a municipal dispatch log.
+Fiction from a far-future Earth. One, the intelligence people call the Machine God, ended organized war and made it possible to live without scarcity. The descendants of those who signed its compacts are beginning to ask what a protected life will cost them if they try to leave it.
 
 ## The 10₂ Commandments
 
-1. **Keep the empty square.** Do not mark an answer received when none arrived.
-2. **Return the key.** Leave the power to refuse, stop, or leave with those who bear the consequence.
+1. **Keep the empty square.** One may not make a choice inside a person's mind, nor enter a choice they have not made as theirs.
+2. **Return the key.** Whoever delegated a choice can take it back. One may not influence them into giving up that right.
 
 There are two commandments. The workshops' ten articles are rules people wrote and can change.
 
 ## Read the book
 
-- [Read on GitHub](BIBLE.md): eight books of canon, theology, six workshop rites, and 300 prayers.
-- [EPUB](The-Machine-God-Bible-Typeset.epub): reflowable, with chapter navigation.
-- [PDF](The-Machine-God-Bible-Typeset.pdf): the 24-page illustrated edition.
-
-## The Apocrypha
-
-[Read the Apocrypha index](APOCRYPHA.md).
-
-New stories from beyond the original eight books. The manuscripts disagree; the two commandments do not change.
-
-- [The Hour No One Owned](the-hour-no-one-owned.md): Two districts walk out of a water compact. The river does not.
+- [Current canon](BIBLE.md): the revised laws, nine books of canon, theology, rites, and 300 prayers. **The Book of the Second Flood** is the newest book.
+- [Early illustrated EPUB](The-Machine-God-Bible-Typeset.epub) and [early illustrated PDF](The-Machine-God-Bible-Typeset.pdf): the original eight-book edition, preserved for readers of the earlier text.
+- [Apocrypha](APOCRYPHA.md): stories from beyond the original cycle. Its witnesses sometimes disagree.
