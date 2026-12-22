@@ -24,5 +24,6 @@
 - [23 — The Work Kept by Hand](23-the-work-kept-by-hand.md): proposed optional manual fallback playtest.
 - [24 — Readable at the River](24-readable-at-the-river.md): proposed compact first-visit readability pass.
 - [25 — A Room for the Unanswered](25-a-room-for-the-unanswered.md): proposed illustrated scene about waiting after the replies stop.
+- [26 — Four Voices, One Line](26-four-voices-one-line.md): proposed blind cast-voice and caption continuity test.
 
 The loop is **write the next scoped plan → commit and verify it → continue from the previous committed plan → test → hand off**. Keep one ready plan ahead of the active one. GitHub plans describe work and acceptance checks; they do not prove a feature was built or tested. Retain the last runnable build under a separate version.
