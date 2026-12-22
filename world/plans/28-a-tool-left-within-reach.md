@@ -1,0 +1,5 @@
+# Slice 28 · A Tool Left Within Reach
+
+**Conditional design.** If the pace playtest finds that readers see more activity but cannot name one capability the player actually gains, strengthen that before adding any more stations. Pick one already working local skill, such as copying a dry-route mark, and let the player see its preparation and handoff from the same vantage point. Reuse an existing prop, sound-optional cue and description. Make the alternative equally visible: stay with the hand-copy route or walk away without loss.
+
+The test is a cold player’s account of what became possible, what someone else can now do, and what they can still refuse. Keep the two actions distinct in monochrome with audio off. Compare the same player-facing route against the current verified build, do not add a quest dependency or claim the previews share a save. If trial feedback instead identifies a route-finding or layout issue, fix that evidence first; do not build this proposal just to fill the queue.
