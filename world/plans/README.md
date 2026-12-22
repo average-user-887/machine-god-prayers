@@ -15,8 +15,9 @@
 - [14 — The Basin at Second Light](14-the-basin-at-second-light.md): playable four-pair wave with four independent physical tests.
 - [15 — Eight Rooms at Once](15-eight-rooms-at-once.md): playable eight-pair wave from one overlook.
 - [16 — Night of the Open Gates](16-night-of-the-open-gates.md): playable final wave with sixteen independent local pairs.
-- [17 — The Long Way Home](17-the-long-way-home.md): two-way walking link and character clues in final testing.
-- [18 — Voices by the Stove](18-voices-by-the-stove.md): proposed voice and silent-caption accessibility pass; no new pair count.
+- [17 — The Long Way Home](17-the-long-way-home.md): playable two-way walking link with named, muted cast cues.
+- [18 — Voices by the Stove](18-voices-by-the-stove.md): optional voice and silent-caption accessibility pass in testing; no new pair count.
 - [19 — Names on the Atlas](19-names-on-the-atlas.md): proposed optional cast guide for earlier journeys.
+- [20 — A Walk at Your Own Pace](20-a-walk-at-your-own-pace.md): proposed simpler first-time Atlas choices, not a new chapter.
 
 The loop is **write the next scoped plan → commit and verify it → continue from the previous committed plan → test → hand off**. Keep one ready plan ahead of the active one. GitHub plans describe work and acceptance checks; they do not prove a feature was built or tested. Retain the last runnable build under a separate version.
