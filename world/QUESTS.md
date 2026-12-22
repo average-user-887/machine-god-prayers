@@ -47,3 +47,7 @@
 ## Reusable logic and teaching references
 
 Use the [draft quest graph](quest-graph.json) for state names and local resolution checks, not as production logic. The [Computer History Museum photolithography timeline](https://www.computerhistory.org/siliconengine/photolithography-techniques-are-used-to-make-silicon-devices/) grounds mask/optical transfer vocabulary; the in-game board is deliberately low complexity. Teach circuits with an isolated simulated bench, simple signal states, and a known-good reference, not a generic ‘repair everything’ button.
+
+## Paper-playable prototype
+
+[The Two Impressions](prototypes/two-impressions.md) turns the Hexi rail-port location into four freely inspectable spaces, two complete local paths and an authority-revocation branch. The [reference model](prototypes/two-impressions.mjs) tests only fictional state transitions; run with `node world/prototypes/two-impressions.mjs`.
