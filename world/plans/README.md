@@ -19,5 +19,6 @@
 - [18 — Voices by the Stove](18-voices-by-the-stove.md): optional voice and silent-caption accessibility pass in testing; no new pair count.
 - [19 — Names on the Atlas](19-names-on-the-atlas.md): proposed optional cast guide for earlier journeys.
 - [20 — A Walk at Your Own Pace](20-a-walk-at-your-own-pace.md): proposed simpler first-time Atlas choices, not a new chapter.
+- [21 — A Witness at the Waterline](21-a-witness-at-the-waterline.md): proposed optional environmental comparison; no new chapter.
 
 The loop is **write the next scoped plan → commit and verify it → continue from the previous committed plan → test → hand off**. Keep one ready plan ahead of the active one. GitHub plans describe work and acceptance checks; they do not prove a feature was built or tested. Retain the last runnable build under a separate version.
