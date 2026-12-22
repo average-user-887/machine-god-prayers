@@ -69,7 +69,7 @@ The tower repeats a convincing capacity from an original service plate. The plat
 
 **Choir of Shelves** (88; [reserve plate](art/choir-of-shelves.jpg)): karst relay stations, a shared dance as timing practice, and one dry carrier for a clinic deed or the only surviving recording of an archivist's mother. A small optional Ring-adjacent localization, not a new prerequisite. [UNESCO’s Škocjan Caves](https://whc.unesco.org/en/list/390/) grounds the contrasting karst terrain, not the invented communities.  
 **Last Safe Span** (87; [winter plate](art/last-safe-span.jpg)): Erie–Niagara winter boom, last-witness reports from both banks, and whether to spend a shared actuator and power on moving a span or keeping a room warm. North American first reserve. [International Joint Commission](https://www.ijc.org/en/all-about-lake-erie-niagara-river-ice-boom).  
-**Listening Slopes** (85): western Andes, old infiltration channels, and a spring that answers the upper terrace late. Avoid making this another simple tank puzzle. [Published field study](https://orca.cardiff.ac.uk/id/eprint/133775/).
+**Listening Slopes** (85; [terrace plate](art/listening-slopes.jpg)): western Andes, old infiltration channels, and a spring that answers the upper terrace late. Avoid making this another simple tank puzzle. [Published field study](https://orca.cardiff.ac.uk/id/eprint/133775/).
 
 ## Selection record
 
