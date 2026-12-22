@@ -51,3 +51,7 @@ Use the [draft quest graph](quest-graph.json) for state names and local resoluti
 ## Paper-playable prototype
 
 [The Two Impressions](prototypes/two-impressions.md) turns the Hexi rail-port location into four freely inspectable spaces, two complete local paths and an authority-revocation branch. The [reference model](prototypes/two-impressions.mjs) tests only fictional state transitions; run with `node world/prototypes/two-impressions.mjs`.
+
+## Committed development queue
+
+See the [plan queue](plans/README.md) for the active slice, the next slice, and the proof required before either is delivered.
