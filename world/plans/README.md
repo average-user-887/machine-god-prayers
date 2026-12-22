@@ -13,8 +13,9 @@
 - [12 — The Works Outside the Window](12-the-works-outside-the-window.md): playable optional campaign, with six working pairs and no save requirement.
 - [13 — The Last Dispatch](13-the-last-dispatch.md): playable optional epilogue for one household’s reversible choice.
 - [14 — The Basin at Second Light](14-the-basin-at-second-light.md): playable four-pair wave with four independent physical tests.
-- [15 — Eight Rooms at Once](15-eight-rooms-at-once.md): eight-pair wave in testing from one overlook.
-- [16 — Night of the Open Gates](16-night-of-the-open-gates.md): planned final wave; keep fully playable pairs separate from proposals.
-- [17 — The Long Way Home](17-the-long-way-home.md): proposed two-way walking link and ridge view; no seamless-world claim.
+- [15 — Eight Rooms at Once](15-eight-rooms-at-once.md): playable eight-pair wave from one overlook.
+- [16 — Night of the Open Gates](16-night-of-the-open-gates.md): final wave in testing; actual pairs and proposals distinguished.
+- [17 — The Long Way Home](17-the-long-way-home.md): proposed two-way walking link with more distinct character clues.
+- [18 — Voices by the Stove](18-voices-by-the-stove.md): proposed voice and silent-caption accessibility pass; no new pair count.
 
 The loop is **write the next scoped plan → commit and verify it → continue from the previous committed plan → test → hand off**. Keep one ready plan ahead of the active one. GitHub plans describe work and acceptance checks; they do not prove a feature was built or tested. Retain the last runnable build under a separate version.

@@ -45,3 +45,18 @@ mute must preserve the visible distinction. Test no archive or assumed
 receipts and don't add together separately scoped powers. Report the connector
 separately from earlier working-pair counts; report exact Web, Windows and
 Linux validation separately. No public game bits. Prior output remains accessible.
+
+## Know who's speaking, even with no sound
+Put a tiny shape and the name into the first readable version of each
+line, then repeat the same shape only as a spatial cue. On the ridge,
+Lale has the loop-handled paper lantern and offers a place to sit;
+Tovin carries a flat key on a square tag and speaks in short practical
+phrases; Ena uses a triangular ribbon against a forecast line and
+puts the current observation first; Bata shows two receiving slots,
+pauses, and says only what reached her. Keep Neri's stitch-loop
+different from Bata's two slots in shared mentions. No color-only
+coding, no accent shorthand for personality, and no fabricated
+shared past. In high contrast, silent and reduced-motion play, visitors
+should still be able to attribute the ridge conversation. Any eventual
+voice clips are prerecorded and optional; no generation at runtime
+and no inference about which evidence was actually observed.
