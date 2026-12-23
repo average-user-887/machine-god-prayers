@@ -1,0 +1,6 @@
+# W211 — W200 transform-safe lens successor
+Independent W200 audit found standalone identity 27+15 passes, but translating fixture root +7m causes false blurred seven-arrival classification even with shutter raised because before/entry query uses origin coordinates. This is a HOLD for hosted use, not a standalone failure.
+
+Next available corrections owner: reproduce baseline using exact W200 source and external audit, then transform ALL emitters, lens entry/exit, shutter, detector and sample/ray planes from a single local authority into world-space. Avoid changing proof geometry to satisfy a test. Test identity and translated/rotated roots, actual blocked and partial rays, seven arrivals, detector width, physical visibility, near/far and wrong orientation, focus/held controls, compact and ordinary entry. If scaling unsupported, explicitly reject it. Preserve interface and source art; freeze exact standalone successor with before/after evidence and independent review. No production mount.
+
+Prior planned W209–210 stays intact; assign after current active work at next eligible lane handoff.
