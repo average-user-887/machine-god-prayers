@@ -1,0 +1,7 @@
+# W03 · Handoffs You Can See
+
+**Queued, not dispatched.** After W02 is verified and handed off, review whether two different verbs actually read at normal scale. Keep the stronger one as the reference. If both rely on explanatory text, a single clarity correction outranks expansion. Before dispatching W03, ratify this scope against the actual W02 evidence and commit the next two-slice queue. Do not build on the assumption two demos shipped.
+
+**One new proof:** a person learns an action and repeats it while the player stands back. The proof of teaching is the learner's independent action, not an item transfer, handoff receipt, unlocked lesson or speed bonus. First inspect [Dry Step R3](dry-step-chapters.md) at the already planned stance; use a different bodily outcome from W02. Let the other worker stop or use their own method. The player can leave, and neither a resting place nor an essential route is affected. Only after that proof, consider a second scene where One forgoes a genuine benefit of its own to help a neighbour, without making care conditional on permission.
+
+**Next dispatch after review:** one authoring lane for observable action, one integration lane for the old shell and local state, one light independent checker for repetition, refusal and reachability. If reviewers cannot see who performed the action, fix staging or keep the scene as a story card. Keep normal camera and silent proof as a gate, never claim player behaviour from a single screenshot. Protect the current stable package.
