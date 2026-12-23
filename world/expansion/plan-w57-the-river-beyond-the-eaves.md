@@ -1,0 +1,3 @@
+# W57 — The river beyond the eaves
+
+The raised overlook revealed the painted roof, but placed its eaves directly in the ordinary river view. The visitor needs distance rather than another forced camera angle. Develop a physically supported scenic platform set back or offset from the roof, with a coherent ramp, solid boundary and visible end. From ordinary walking position after a normal turn, the image should contain a legible roof silhouette with some material, a broad river, near bank and far hills together. Preserve previous controls and the optional nature of the walk. Compare real rendered views against both previous versions; do not make a synthetic render or ray clearance substitute for the ordinary scene. The world may remain simple while the route is tested.
