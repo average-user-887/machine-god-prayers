@@ -1,0 +1,7 @@
+# W07 · The Room Was Already Singing
+
+Queued after the Field Desk or independent only as a privately reviewed encounter card. Do not fork another world hub. Contrast early single-hand repair with a scene where separate obligations and ordinary life coexist: two working bays and a public dance or rehearsal space. None is a reward for the others finishing. Make the room feel peopled before the player touches it.
+
+Give the player a way to make one visible accommodation, such as moving a light acoustic screen within an already approved bay while keeping a public line clear. It is not the previous witness-sightline puzzle: the focus is two incompatible rhythms appearing side by side, a person's choice about company, and a quiet fallback if nobody wants the accommodation. A muted player can follow these via feet or sleeves keeping time, object movement, and open seating. Do not model people as data captured by One, add clock pressure, or punish leaving a song unfinished. If audio is ever used it is optional and sourced separately; the physical reading comes first.
+
+**Dispatch after handoff:** one Astra or Sol scene owner, one Sol motion/controls owner, one Terra independent muted first look. Ask who chose to keep working and where a second activity becomes possible; if reviewers can only count crews or read labels, hold as a short story instead. Keep public routes, state and locked older artifacts unchanged.
