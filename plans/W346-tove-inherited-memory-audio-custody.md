@@ -1,0 +1,3 @@
+# W346 – Tove inherited-memory and audio alignment
+
+Lane: story, isolated read-only on the released baseline while W343 is reviewed. Use the actual dialogue line/voice bindings identified in W339 to distinguish present lived experience from an inherited account. Produce a small replacement dialogue set and exact voice/caption handoff; specify each affected clip, duration/trigger, original speaker and delivery, and unchanged lines. Preserve character purpose, emotional tension, choice and route. No actual source or audio change until the existing release and independent review are complete. If an original line is still valid, retain it. Review against the core world mythology and provide a precise test for spoken/caption agreement and no state change.
