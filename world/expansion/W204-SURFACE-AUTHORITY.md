@@ -8,3 +8,5 @@ Independent review found a mismatch at two borders of the forensic soundwalk: a 
 - Consider a small reversible visual surface or caption cue for accessible evidence. No new audio generation, physical machinery instruction, production scene edits or fake integration.
 
 Freeze a successor for independent review. This correction precedes any use of the soundwalk in a live game but must not interrupt the currently finishing recital or block other asset work.
+
+Additional independent observation: the active steady-air recording played while the acceptance status replaced its identifying caption. Preserve an explicit ‘simulated steady-air comparison’ caption whenever that recording is active, separately from acceptance/status text. Test native positive audio and visible caption simultaneously; muted users receive the same informational cue. Preserve captions for all other comparisons.
