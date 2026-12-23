@@ -1,0 +1,7 @@
+# W04 execution · The cost of a warm room
+
+Queued after the W03 handoff, unless the coordinator explicitly commissions an independent art or mechanics testbed that never reads or writes W03. This is a separate local portrait of the care in [What One Keeps Warm](what-one-keeps-warm.md), not a new game-system dependency.
+
+A meal room is genuinely worth preserving: shared evening life, warmth and a plain dry bench. Place its two ordinary signs of use in view from the entrance. A local Keeper can accept a clearly bounded hypothetical help offer: One voluntarily lends its own reserve and forgoes a calibration slot. Show both results at once: a filled shared-use place, and the specific instrument station that stays empty. Declining the offer must leave the pre-existing manual reserve and right to a meal intact. Unknown external reports stay unknown. Nobody needs give a key or worship to use the room. One’s contribution is an authored in-world event and not a live model, real power-switching instruction, hidden automation, or countdown.
+
+**After the gate:** separate room art, choice/state wiring and Terra first-look audit; record last verified build before mounting any new scene. Test no-action, accepted bounded help, refusal, and leave/return. In sound-off normal frames ask which good happened, what One gave up, and what the residents still control. If only a status label changes, ship an illustrated companion instead of calling it playable. Preserve previous game artifacts and independent saves.
