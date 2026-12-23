@@ -1,0 +1,3 @@
+# W56 — The shelter return
+
+Only after the standalone encounter passes independent ordinary-view input and gesture review, consider one clear physical threshold from a shelter path. Enter by proximity and explicit action, leave even during an offered gesture, return inward without an immediate retrigger. Confirm that a declined offer, accepted gift, and walk-away do not modify any other story branch. Preserve the previous stable court instead of promising the entire world works. If any ordinary-view prop is hidden or the exit becomes unclear, stop admission until corrected. The encounter earns trust through the visible offer and its absence of consequences, not a narrated moral.
