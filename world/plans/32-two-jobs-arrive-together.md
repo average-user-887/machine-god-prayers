@@ -1,0 +1,9 @@
+# Slice 32 · Two Jobs Arrive Together
+
+The first half of the recovery has room to watch one repair from beginning to end. Later, the valley has learned enough to work in parallel, and the next dependency arrives before the player finishes watching the first. The pace belongs to the valley, not to a timer on the player.
+
+Use two late scenes with distinct work, beside one early hand repair as a contrast. Frame three stages of the same handoff: a worker alone with a part they cannot use; the worker's actual signal or mark making that part useful elsewhere; a later panorama in which there are now more independent jobs than the player can watch from that spot. Make the late proof a particular dependency among existing objects, not a reskinned crew-count test. If the second job has no genuine dependency in current authored state, use a playable walk between two existing Atlas previews or a grounded field card and mark those states independent; never fake a save carried or invent a running job.
+
+The demo's projected work fronts remain 1 → 2 → 4 → 8 → 16, not a measured economy or automatic resource multiplier. Link skills and tools to dependencies, not calendar deadlines. No combat, forced timers, new rewards, fabricated completion counts, shared save claims across independent Atlas previews, or new mandatory route. Pausing, helping out of order or walking home costs nothing. Late pace should feel busy without punishing a player who wants time to look.
+
+Acceptance: with sound off, compare equal-duration samples of early and late. A fresh reader must distinguish “my attention cannot keep up with independent work” from “my character is being timed,” and point at a concrete object or gesture as evidence of who could use a prior repair. Check walk-away and return without penalty, unchanged tool and completion totals, and no implication of a continuous save between previews.
