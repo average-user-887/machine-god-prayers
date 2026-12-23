@@ -1,0 +1,3 @@
+# W53 — The unobscured reading
+
+The archivist cannot learn a lesson from a record the room conceals. Lower or recess the decorative foreground crossbeam in the ordinary viewing position; preserve the distinction between an unread sign and a truly dark sign. All three rows and every symbol must be visible at once, including Ash. Do not modify the logic, alter the signs, imply actual electrical wiring, or add an unlocking gate. Compare ordinary before/after views at the same camera and resolution. A witness must repeat the dark-arrival comparison, independent read of origin and both joins, Ash unknown-to-observed, note, reset and exit. Integrate only after the actual view and interactions pass.
