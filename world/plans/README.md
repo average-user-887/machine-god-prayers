@@ -27,5 +27,7 @@
 - [26 — Four Voices, One Line](26-four-voices-one-line.md): proposed blind cast-voice and caption continuity test.
 - [27 — The Valley Does Not Wait](27-the-valley-does-not-wait.md): proposed playtest of how the campaign’s acceleration feels.
 - [28 — A Tool Left Within Reach](28-a-tool-left-within-reach.md): conditional follow-up if the playtest finds a skill handoff is unclear.
+- [29 — The Portrait Door](29-the-portrait-door.md): scoped Web entry accessibility improvement.
+- [30 — The Mark They Kept](30-the-mark-they-kept.md): optional physical proof of one transferred skill.
 
 The loop is **write the next scoped plan → commit and verify it → continue from the previous committed plan → test → hand off**. Keep one ready plan ahead of the active one. GitHub plans describe work and acceptance checks; they do not prove a feature was built or tested. Retain the last runnable build under a separate version.
