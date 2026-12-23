@@ -1,0 +1,7 @@
+# Slice 33 · The Hour They Did Not Spend
+
+At the end, several crews can work without waiting for the player. That does not mean every spare hour has to be spent. At an established late bench, show two genuine reasons to leave something unstarted: the person who knows the next operation is not there, or a resident wants to use a shared place for singing. The contrast is with a once-infallible service that would always resolve the demand, not with neighbours doing the slow work.
+
+Prefer a single optional late-world observation tied to existing set dressing and an existing named character. Let the player hear the invitation or simply keep walking. If there is no suitable late space without changing its role, make a short illustrated story and label the scene as outside the playable demonstration. Do not write a second ending, portray disobedience as resource loss, award a consent point, promise every local request now gets met, or invent an operational Machine God reply.
+
+Acceptance: with audio off, an ordinary camera view should distinguish a useful device being left ready from a device broken or blocked by a quest. Show one real object deliberately put aside, one visible invitation to spend the time differently, and one unfulfilled need that remains named. Walk away and return without a timer, penalty, save mutation or altered progress. Compare to the late busy sample, so the player can feel that the valley is moving quickly without being required to move at its pace.
