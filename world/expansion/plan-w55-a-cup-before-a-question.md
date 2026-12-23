@@ -1,0 +1,3 @@
+# W55 — A cup before a question
+
+Vela remembers a time before the water: the One would send a cup before the hand even reached for it. In this small shelter she learns to make the offer without predicting the answer. An animated gesture shows the invitation; a visitor may inspect, accept, decline, or simply walk away. No unseen ledger, no automatic repair or unlocked route, no compulsory dialogue. The physical cup, bench and free exit must remain readable under the ordinary camera. Use the already original Vela animation and an independent one-room encounter; preserve the distinction between voluntary offering and the One's good intention that accidentally displaced agency. Keep the scene small, colorful, and playable, with exact reset and exit checks.
