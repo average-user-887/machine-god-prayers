@@ -29,5 +29,6 @@
 - [28 — A Tool Left Within Reach](28-a-tool-left-within-reach.md): conditional follow-up if the playtest finds a skill handoff is unclear.
 - [29 — The Portrait Door](29-the-portrait-door.md): scoped Web entry accessibility improvement.
 - [30 — The Mark They Kept](30-the-mark-they-kept.md): optional physical proof of one transferred skill.
+- [31 — The Wind Between the Houses](31-the-wind-between-the-houses.md): optional wind-observation contrast, without a new power total.
 
 The loop is **write the next scoped plan → commit and verify it → continue from the previous committed plan → test → hand off**. Keep one ready plan ahead of the active one. GitHub plans describe work and acceptance checks; they do not prove a feature was built or tested. Retain the last runnable build under a separate version.
