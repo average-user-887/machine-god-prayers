@@ -1,0 +1,7 @@
+# The west landing: preflight, not a playable passage
+
+The upper Guestwing walk has a plausible future side landing on its outer west edge, south of the cloth crossing and before the roof. It can sit alongside the upper walkway rather than changing the lower walk or its mid-link. The upper and lower paths must both retain their existing crossing and separate guarded approaches.
+
+The next mockup should draw a short level reclaimed-timber spur, with visible rails and a capped far end. The Learning Yard sign belongs to that spur, not the main road. Enter by a deliberate doorway action only, return to the same spur's inward marker through the Yard's existing Home Walk gate, and leave the main paths free. The player who skips the Yard continues along the river normally.
+
+**Unverified:** actual roof/bargeboard and foliage clearance, spur floor continuity, guard corners, the nested transition and return. The design review found a plausible static location; no new playable passage was built. Keep the existing accepted Court/Two Banks build and separate Learning Yard until an ordinary run proves this connection. The old quiet mill and the dark vault on the far bank remain scenic landmarks, not accessible destinations.
