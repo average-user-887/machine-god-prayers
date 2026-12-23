@@ -31,5 +31,6 @@
 - [30 — The Mark They Kept](30-the-mark-they-kept.md): optional physical proof of one transferred skill.
 - [31 — The Wind Between the Houses](31-the-wind-between-the-houses.md): optional wind-observation contrast, without a new power total.
 - [32 — Two Jobs Arrive Together](32-two-jobs-arrive-together.md): proposed pacing comparison through independent visible work, not a timer.
+- [33 — The Hour They Did Not Spend](33-the-hour-they-did-not-spend.md): proposed quiet contrast to the late rush, with no lost progress.
 
 The loop is **write the next scoped plan → commit and verify it → continue from the previous committed plan → test → hand off**. Keep one ready plan ahead of the active one. GitHub plans describe work and acceptance checks; they do not prove a feature was built or tested. Retain the last runnable build under a separate version.
