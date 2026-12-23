@@ -1,0 +1,3 @@
+# W78 — Translate the painted valley
+
+Once the W77 illustration and W73 exterior are available, compare actual normal gameplay screenshots to the concept; identify only a few high-value art differences: skyline, material, near/mid/far composition, legible fork and actual reuse. Do not copy pixels into the 3D world or falsely label the painting gameplay. Translate selected motifs into original reusable assets and bounded art-only slices, not by altering tested route collision or crowding the signs. Keep every accepted path, cross-link and return stable. Any new texture or model must have provenance and exact export/ordinary view checks. No full regional claim without real walkable evidence.
