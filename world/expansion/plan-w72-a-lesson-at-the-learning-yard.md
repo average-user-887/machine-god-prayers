@@ -1,0 +1,3 @@
+# W72 — A lesson at the learning yard
+
+Once the physical 3D two-lot lesson and its teaching cues have passed independent actual review, give it one unambiguous threshold at the learning yard. This is a place people may work, observe, or skip. A visitor enters by proximity and explicit action; leaving at any stage discards unfinished work and returns inward without carrying hidden rewards. The matched small/large studies remain available independently and no other valley route depends on their completion. Verify a no-work visit, a first-lot leave and a full mixed/reuse path, then return to the shared yard. Mount separately before any city integration; keep the exact proven workshop package and older valley builds untouched.
