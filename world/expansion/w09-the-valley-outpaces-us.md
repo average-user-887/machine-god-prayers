@@ -1,0 +1,7 @@
+# W09 · The Valley Outpaces Us
+
+Queued after W08 handoff. This is the first short interactive pacing study, not a promise of an autonomous economy. Begin with one person and a single observation in an ordinary early room. In a separate late scene show a comparable operation as one among several *existing* optional human efforts. Atlas/read-only remains available, and no visit starts a timer or earns an XP permission.
+
+A prospective compact late yard can present 1, then 2, then up to 4 distinct active work opportunities after a locally verifiable teaching handoff. Each addition must be a particular visible independent task that does not falsely consume the earlier product: two-person carry, fabric repair, fitting check, or a voluntary neighbourhood invitation. The learner's ability to explain what to check becomes an optional shortcut, not a lockout for another player. Existing W07 proves social life is not a transition reward. No speed bars, fake increase in motion under one worker, assumed shared save or penalty for coming back later.
+
+**Draft successor lanes:** one model/geometry lead, one actor/teaching state owner, one timing-independent acceptance runner, Terra ordinary-frame action per workfront and a scope review for count/pacing claims. Test matched 20-second observations rather than in-game countdowns. A viewer should be able to point to a second independent task, not just read more entries. If substantial compounding isn't legible, ship the real small comparison and keep the exponent as design direction, not a measured result.
