@@ -1,0 +1,3 @@
+# W275 — reclaimed materials and visual language
+
+Use W273 approved painting references and exact existing Court/Banks/Reeds geometry to derive a small cohesive material kit: weathered ceramic, recycled timber, oxidized bronze, woven cloth and plant-edge detail. Produce tiling or appropriately sized textures, palettes, usage notes, source and license record; distinguish decorative from walkable surfaces. Keep texture and visual detail from hiding actual A/B marks, witness and route signage. Validate contact sheet and inspect at target scene scale, no physics or visibility change, no in-game claims without actual integration. Offer only approved assets to the integration owner; do not modify production or introduce unrelated regions.
