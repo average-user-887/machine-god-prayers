@@ -1,5 +1,7 @@
 # Development plan queue
 
+[Read the twelve-slice Godot roadmap](next-twelve-godot-slices.md) for the R30b pickup and the next arc.
+
 - [02 — Quiet Latitude](02-quiet-latitude.md): runnable second chapter, independent of the rail port.
 - [03 — The Traveling Nave](03-traveling-nave.md): runnable third chapter.
 - [04 — The Thirst Ledger](04-thirst-ledger.md): runnable fourth chapter.
