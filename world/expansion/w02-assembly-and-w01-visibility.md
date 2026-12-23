@@ -1,0 +1,11 @@
+# W01 and W02 · Fix visibility while assembling the independent preview
+
+**Decision at handoff.** W01's corrected source passes both walking loops and tested keep-out checks. Exact renders show the landings and parked cart, but the contained demo, roof runoff and sealed potable supplies still read as ambiguous at normal scale. Hold W01 as the release candidate with one open visual gate. R30b remains the stable playable fallback. W02 assembly can start independently: mount the screen only in its documented Coast bay and keep the Ring sample a standalone local station until an actual safe F footprint is tested. Do not copy or claim a connected W01 map.
+
+1. **W01 visual correction:** in an isolated candidate copy, change only decorative water marks and prop staging. Separate sealed supplies, a bounded demonstrator and the roof outfall by shape, position and value. No route, collision, camera scope, connectivity or water simulation change. Cold test and recheck actual walking program before promoting.
+2. **W02 generation/integration:** create an isolated private project with a small two-preview launcher. Namespace exact authored modules, mount only Coast's screen at the agreed anchor, keep Ring's module unmounted, and verify exact reset on leaving each preview. Use Astra for the complex assembly, without redoing working components.
+3. **Independent first visual review:** Terra reviews the screen's before/after geometry at normal scale, then the W01 correction as available, no code writes. Escalate only if an actual ambiguity or conflict remains.
+4. **Independent W02 acceptance:** prepare targeted test harness for actual input, fresh preview reset, Coast route preservation at both screen states, and no new collision/persistence. Run only on exact frozen integrated candidate.
+5. **Private custody:** prepare minimum package allowlist and verification for W02 independently of A/B/C source repositories. Do not deliver a package before acceptance.
+
+Retain the [earlier parallel lanes plan](w02-parallel-testbeds.md) and [Prime Directive](../../PRIME-DIRECTIVE.md). Each lane owns separate files. The next decision is whether the simpler two-preview W02 candidate passes, not whether all eight proposed chapters exist.
