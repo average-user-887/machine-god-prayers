@@ -1,0 +1,10 @@
+# W212–213 — educational diagnostic equipment
+No production edits. Each is a standalone bounded slice with actual interaction evidence, correct and incorrect paths, clear caption, keyboard ownership, reset, tested re-entry, compact framing and independent audit. A produced asset is not an integrated level.
+
+## W212 — Transparent inspection instrument
+Owner requested X-ray view with tools. Fictional low-energy inspection overlay exposes three layered assemblies only when the player aims a portable tool at a visible target. No real ionizing instrument engineering. One assembly contains an interrupted path, one a normal visible path, one a visually plausible but hidden mismatch. Actual line-of-sight ray and physical reach gate the overlay; opaque occluder blocks it, no seeing through the world. Player picks the matching removable symbolic part, sees a positive/negative test and records a witness; no automatic win from hovering. Original meshes, distinct visual patterns and text, nonmodal inspect where feasible. Test change from tool to menu, movement, focus and exit with no stale action/overlay.
+
+## W213 — Silent archive racks, one missing link
+Original fictional three-rack compute hall with optical status patterns, fans and a bell cue when an isolated local diagnostic succeeds. Identify three distinct faults from telemetry (missing link, simulated unavailable module, wrong cooling path) using inspection and a small log panel; swap only toy modules after explicit quiescence. Healthy control, competing plausible fault, evidence-based restoration and reversible reset. No actual energized server repair or operational power instructions. Physical route/occlusion and separate local diagnostic vs narrative proof, no global resurrection claim. Audio uses owned prior cues or new original small signals; measured mute and no replay after ownership loss.
+
+W211 transform correction precedes these if same lane. Keep late-world acceleration, player learns to reason instead of guessing.
