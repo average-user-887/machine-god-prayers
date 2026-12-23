@@ -1,0 +1,3 @@
+# W345 – Conditional dialogue integration
+
+After W316 is delivered and W343 independently accepted, integrate only its two approved dialogue paths. Verify baseline lineage and exact unchanged values, preserve routes and all five save documents, confirm text and audio ownership, exercise ordinary entry, dialogue, memory, return and cold restarts. Run inherited integration regression and independent review. Hold if either prerequisite is missing. No new map, art, sound or mechanics in this join.
