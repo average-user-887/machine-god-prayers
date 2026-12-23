@@ -1,0 +1,5 @@
+# W271 — preserve ownership of local checkpoints
+
+An independent audit of the corrected voluntary crew candidate found that an ordinary Save or cold restore can accept a symlink where a regular owned checkpoint is required. Treat it as a release HOLD, not a feature.
+
+On an isolated candidate based on the exact frozen source, refuse directory and symbolic-link endpoints including dangling links for both staging and prior paths before accepting or mutating a save/restore. Do not remove or overwrite unowned stage entries. Preserve the existing neutral withdrawal, consent, focus, event outcome, and finite ledger behavior. Use exact prior/current checkpoint fixtures and assert rejected operations leave independent targets and existing prior bytes unchanged. Include old audit reproduction, valid positive save and separate-process cold restore, malformed/dangling/link and directory controls, and all prior suites unchanged. Freeze source and native receipt for separate review. Integration must not accept this donor before independent PASS. No real user save data or production edits.
