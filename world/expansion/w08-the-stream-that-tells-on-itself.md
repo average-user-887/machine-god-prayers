@@ -1,0 +1,7 @@
+# W08 · The Stream That Tells on Itself
+
+Queued after the W07 handoff unless explicitly commissioned as a separate art or tabletop reference. Leave rooms and papers behind for a short painted ridge and a walkable overlook of a small recycled demonstration wheel. This is not a water service, generator repair or real public hydrology exercise.
+
+The essential difference is route and observation rather than moving another object into a slot. Follow one wet streak under the covered path to its visible end. From a different viewpoint, compare a paper float marker at the closed demo tray and the wheel's turning marks, then deliberately let the viewer choose "not enough to know." A wheel can turn because somebody spun it by hand; only a separate feed witness rules out the wrong story. Make that contrast through geometry and a repeatable visible pose, never an invented electrical reading. The reclaimed trough, clear living path, stock and dinner stay unchanged.
+
+**Next execution packet:** Astra landscape or Sol constrained outdoor geometry, one non-overlapping controller/observation owner, Terra ordinary muted camera review and an independent two-route/idle test. Use one compact site and keep travel paths open, mark water/do-not-build edge honestly, no new Atlas connection or live apparatus. Test the hand-turned/real-demo distinction with the same markers, no cue reliant on hue, and a reversible leave. If it reads like a scenic cutscene, ship a field card until the observation is playable. Preserve previous accepted build.
