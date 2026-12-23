@@ -1,0 +1,5 @@
+# W270 — readable physical feedback for the field expedition
+
+**Depends on:** W262 asset kit; W263 reference sheets; W258/259 actual mechanics and W260 stable IDs. Do not invent unreleased outcomes or add a new location.
+
+Create original painterly, game-ready visual feedback for the existing Court/Banks/Reeds visit: observation, historical versus fresh witness, blocked/unpowered, verified repair, and safe return. Use the same shapes and captions as the notebook; integrate with the device's geometry and audio cue IDs. Produce editable source, transparent exports, size/contrast review and a small in-engine or exact mock UI proof at realistic resolution. Include both color and noncolor distinctions. Clarify which visuals represent actual mechanics vs proposals; do not modify production or imply a device works when it doesn't. Send source, provenance, asset manifest and screenshots to independent QA and integration. Gate: no duplicated or mislabelled clue IDs, no obscuring actual travel, no untested accessibility claim.
