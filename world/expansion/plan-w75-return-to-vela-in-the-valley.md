@@ -1,0 +1,3 @@
+# W75 — Return to Vela in the valley
+
+The new two-landing offer must retain the old shelter path's tested freedom. Create a fresh version of the short optional path using the independently accepted original W69 room, not a rewrite. Make the actual cup sign clear, E only at the physical threshold, F8/Esc returns inward even mid-offer, and the separate exit remains free. Refusal leaves the cup at the woven square; explicit acceptance moves it to the round coaster, and neither persists on reentry. Verify a no-choice visit, refusal, acceptance and clean return with ordinary actual input. Preserve previous source and W50 playable court; this is a small improved route, not a whole-world integration. The W66 valley may admit this exact host only after actual route evidence.
