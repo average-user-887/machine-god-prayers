@@ -1,0 +1,7 @@
+# W10 · The Answer They Did Not Use
+
+A quiet optional late scene after the local pacing review. It pairs with the earlier promise of genuine care, and does not ask the player to choose between a foolish human and an omnipotent One.
+
+At a shelter, people already have a usable manual route. They ask One to compare two draft ways to move a fragile crate, not to operate anything. One gives a useful answer and tells them what it cannot know beyond the missing bridge witness. A named keeper chooses not to use the suggestion. Keep the manual tools and both pieces of written evidence where a stranger can point to them. If the keeper asks for different, narrower help, One does that small task, with no punishment or surcharge for prior refusal. No automatic agreement, promised weather or second intelligence.
+
+**Staging direction:** visually distinct known manual way, proposed alternative and unresolved bridge condition in the same visit. Use maps, masks and a small physical parcel model rather than a live control or completed delivery receipt. The room stays open after any choice. Silent ordinary-camera check: actual answer detected, actual condition unknown, route choice still belongs to the keeper. If the boundary is only exposition, make it a short written scene. Use no new mandatory route, live transport advice, combat, mines, timers or shared save. Keep the validated game available while developing it.
