@@ -1,0 +1,3 @@
+# W58 — A landscape with reasons
+
+When the overlook has an honest, readable view, paint geography with evidence of a flood: exposed stone courses, wet-to-dry transitions, river movement, repaired roofs, a path climbing to homes and a distant landmark. Use original stone and roof modules as accents, not repeated stamps. Seek broader depth and foreground-middle-distance relationships rather than filling the frame with geometry. Keep route collision and player scale unchanged unless a distinct tested slice is planned. Compare ordinary 1280×720 before/after, evaluate silhouette and material readability without hiding through a cinematic camera. No resource extraction, combat, or unrealized promises of a finished open world.
