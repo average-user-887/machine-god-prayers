@@ -1,0 +1,5 @@
+# W654 — Native preview packaging and save-isolation preflight
+If and only if W638 independent accepts W637, plan exact Windows and Linux test-only packaging from the admitted immutable source and existing approved templates. Verify platform identity, separate save namespace, exact packed bytes, source lineage, safe rollback, input defaults and device/renderer requirements. A build compiled or inspected on another OS is not an actual platform launch. No Steam upload, account action, public release, or production replacement. Until independent acceptance, prepare the release recipe only.
+
+# W655 — Player-facing native preview guide
+Prepare concise instructions for the exact accepted preview, including optional interaction controls, accessible HUD modes, helper recovery, genuine Unknown readings and alternate routes without solution spoilers. State known hardware/platform validation limits and how to return to the stable fallback. No promise of unimplemented map links or modes. Record player feedback in an isolated issue list without changing the product or publishing private files.
