@@ -1,0 +1,5 @@
+# W672 — Native platform acceptance checklist
+Prepare a private concise test protocol for the delivered Windows test-only candidate. Pin exact executable, independently accepted adjacent pack and rollback. Distinguish application launch, real backend and GPU adapter, raster, input/HUD readability at multiple resolutions, audio device, save isolation and actual frame pacing. Make each test reproducible and capture failures without modifying the current product. No user-host use or actual OS/GPU claims in this source-only plan; no Steam account action.
+
+# W673 — Linux exact template provenance and release readiness
+Research only official exact engine release and Linux export-template availability, checksum and ABI constraints. Preserve the prior missing-template hold; do not substitute editor binary, another version, or bypass a download gate. If a valid exact template is later available through an authorized route, a separate native build and actual Linux validation can proceed. Until then keep Linux clearly held and retain Windows test-only fallback. No repeated download attempts, paid services or public release.
