@@ -1,0 +1,9 @@
+# W860 / W861 — Imported terrain precision before route admission
+
+W832 actual read-only diagnosis reproduced W804's first admission failure. Real GLTF node/mesh count, transform and candidate triangles passed, physical inherited floor rays match within roughly 8e-8 m, CPU chunk and all eight foliage values pass. Actual imported visual terrain point guard fails all 36 samples with maximum error approximately 0.030043 m against the original 0.002 m bound. A root-self hypothesis is disproven.
+
+## W860 author
+Preserve original W804/W832 source, diagnostic and failed flags. Investigate exact Godot 4.8 importer/resource precision, actual vertex buffer and local coordinate transforms versus the intended raw mesh; use pinned official source/docs and direct evidence rather than assumption. If the discrepancy is imported coordinate quantization or another exact cause, choose the minimal separate verified correction (e.g. importer configuration or source-local coordinate representation with exact external transform) that preserves the canonical terrain and physical route/collider, and demonstrates the unchanged original 2 mm point criterion in the actual imported mesh. Do not relax tolerance, silently snap expected values or bypass terrain/foliage/usable guards. Preserve asset IDs, source data, actual floor rays/topology and no false Atlas link. Stage read-only comparative driver including 36 point residuals and genuine damaged scene negative; actual native only when exclusive slot. No new audio or current-world changes.
+
+## W861 independent
+Reproduce old actual per-clause/36-sample failure; verify exact importer/transform cause and corrected same original thresholds and canonical floor/foliage data. Actual ordinary 60m route, marker evidence, return, fresh focus/cold then separate, no GPU/render/release claim. Reject any guard weakening or unsupported explanation.
