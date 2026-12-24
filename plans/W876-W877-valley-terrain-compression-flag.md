@@ -1,0 +1,9 @@
+# W876 / W877 — Valley terrain import precision correction
+
+W871's actual read-only diagnosis on exact W838 proves the distinct valley failure: default compressed import fails all 138 clipped support samples under the original 2 mm test (maximum about 55.3991 mm). Raw GLB passes all; matched detached same GLB with only FORCE_DISABLE_MESH_COMPRESSION flag64 passes all 138 (maximum about 0.0457764 mm). Both candidate filters select the same 36 triangles, transform/face counts pass, original guard false and floor/pawn/eye/rails absent. No traversal was claimed.
+
+## W876 author
+Preserve original W820 parser HOLD, W838 corrected parser/first actual adverse and W871 diagnostic. Create a separate exact minimal terrain-specific named flag correction, using an optional import flag at the local helper so only terrain import is uncompressed; leave water call/default and all other source, source mesh, collision/route geometry, guard (original 2mm), input and ordinary driver unchanged. Exact inverse and raw/source custody. Stage new actual read-only per-clause gate proof of 138 samples, 36 prefilter candidates, unchanged transforms, actual bounded floor/pawn/eye/rails and support; run ordinary full route both directions only if admission genuinely passes. Old failure replay before new actual. No tolerance relaxation, expected snap, guard bypass, synthetic teleport, no current Atlas/world/audio. Actual native only with exclusive slot.
+
+## W877 independent
+Verify exact narrow flag and unchanged water/data/driver, reproduce old default compressed actual adverse and corrected true native support/admission. Independently traverse ordinary full route and challenge meaningful visual/current camera/hidden target/near-far/focus only after actual basic route and collider accepted. Scope source/actual geometry separately from native graphics, GPU/performance and connected world. No release adoption.
