@@ -1,0 +1,9 @@
+# W888 / W889 — Fixed nursery source placement
+
+Move from disconnected prop meshes and source route drawings toward a real authored settlement dressing. W828/W829 refine the source-only Commons-to-Nursery route; W854/W855 independently accept the corrected six original architectural meshes and clear passages. Nothing is mounted to the current game.
+
+## W888 author
+Create a separate deterministic source-only placement scene/manifest using exact W828/W829 and W786 terrain and exact W854 corrected assets. Place each approved asset only within a compatible proposed dry footprint with actual geometry bounds, terrain height/grade at all critical supports, stable yaw, conservative body/access corridor clearances, one optional cache screen/stance and ordinary route reserve. Where terrain slopes, use explicit original local source support pads/feet derived from actual terrain sampling and verified mesh-contact interfaces rather than floating, clipping or falsely claiming flat ground. Keep through-opening access, no obstacles in 3.6m/6m reserve except expressly compatible site entry geometry, no wet/no-build/forest interference. Actual fixed transforms and source-level contact/overlap/clearance evidence, reproducible scene/GLB/manifest and schematic diagram. Unapproved props left absent, no fake forest or living plants. No actual current collider/world route/renderer/GPU/gameplay or structural certification. No engine/audio generation; actual scene import/traversal/render later exclusive.
+
+## W889 independent
+Verify exact terrain and mesh provenance, per-foot support/reserve and prop-bound contacts vs actual source triangles/mesh, route/access/cache sightlines and intentional clearances, deterministic placement and absence of location/scene double ownership. If terrain/asset cannot fit, HOLD rather than relax constraints. Actual scene import/collision/ordinary traversal/raster and user visual acceptance separately gated.
