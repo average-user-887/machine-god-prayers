@@ -1,0 +1,9 @@
+# W844 / W845 — Original optical workshop asset kit
+
+W810 has a finite-stock abstract optical workshop, narrative accepted and one keeper-custody correction pending. Give it a distinct tactile 3D language while keeping logic/current runtime unchanged. Avoid replicas of real lab hardware or unrelated stock assets.
+
+## W844 author
+Create a separate original inspectable 3D mesh kit: a repaired wooden/stone/composite optical bench, narrow/broad/damaged aperture plates with visibly distinct actual openings/defects, two clean and one damaged ruled receiver (contrast marks must be visibly legible in source geometry, not an actual render claim), a mechanical dry holder, and a separate storage stand. Real-scale dimensions, interesting handmade wear and pastel ceramic/oxidized metal materials, separate named parts and attachment/inspection points, conservative contact and clearance bounds. No hazardous light source or actual optics experiment, no physical accuracy beyond explicitly designed geometry. Generate standalone glTF/mesh source and deterministic Blender import/edit recipe without running shared engine; validate finite vertices, index bounds/topology/normals/materials, open intentional apertures and distinguishable silhouettes. Preserve W810 source/stock logic and assets; never claim actual UI, routing, placement or rendered optical result. No new audio or music.
+
+## W845 independent
+Check physical aperture topology, receiver differentiation without color alone, scale and attachment, actual mesh material/bounds, source-only accessibility distinctions, stock ID mapping exactly one of each object. Challenge whether an aperture is merely painted or actually open; no actual optics simulation, renderer/GPU/placement/game integration. Later actual Blender and puzzle integration independently gated.
