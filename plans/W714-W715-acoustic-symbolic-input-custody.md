@@ -1,0 +1,5 @@
+# W714 — Acoustic observation helper input correction
+Independent review confirms the intended observation semantics but exposes concrete symbolic helper gaps: truthy text flags can act as true booleans, absent revision can satisfy comparison, and contradictory same-event views cause a performed-event count to depend on record order. Preserve exact prior source and test evidence. Require exact typed booleans, nonempty typed revision/event/identity fields and stable conflict aggregation independent of input order; disagreement remains Unknown. Keep previous corroboration/repetition, matched baseline/input, truthful partial and natural context rules unchanged. No audio, runtime or game claim.
+
+# W715 — Independent corrected symbolic event gate
+A nonauthor replays exact malformed-flag, absent-revision and conflicting-order negatives plus prior named controls. Validate both ordering directions and legitimate same-event corroboration versus comparable repeats. Report symbolic evidence only; actual physical observation, visual captions and subjective/native audio remain later gates. No generation or production.
