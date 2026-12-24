@@ -1,0 +1,5 @@
+# W684 — Fixed-world visual budget and LOD preflight
+Use exact authored terrain, foliage placements, detached world boundary and planned sectors to estimate source data, actual triangle and instance counts, near/mid/far geometry and material requirements. Propose deterministic precomputed LODs, occlusion and chunk-level visibility without creating new randomized terrain or changing canonical placement identity. Retain monumental landscape and identifiable foreground details. Define target native quality profiles, honest limits and what must be measured on actual GPU before selecting cuts; estimates are not performance. No runtime edits or actual benchmark while another slot is occupied.
+
+# W685 — Independent visual budget review
+A nonauthor checks exact counts, source versus expanded instances, visibility assumptions, stable IDs, memory and CPU/GPU metric distinctions, quality thresholds and fallback. Require actual native frame-time, dedicated VRAM where available, display resolution, raster and traversal before claiming performance. Do not trade away untested visual scale or user-required details based on static estimates. No public release.
