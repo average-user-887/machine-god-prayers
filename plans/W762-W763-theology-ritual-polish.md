@@ -1,0 +1,5 @@
+# W762 — Targeted theology ritual polish
+Use the accepted private theology companion and independent review. Preserve both exact commandments and prior prayer collection, genuine prior care and absence, and distinct ritual purposes. Vary the situation–speech–constraint rhythm; let concrete gestures end some scenes instead of redundant moral summaries. Clarify present receipt remains unestablished rather than determined absent, separate actual sky from desired observation, who removed blank paper, listener does not authorize an owner's love, and unsafe toy remains with carer rather than child preference granting permission. No new historical truth, actual service, audio/music, public Bible replacement or game changes.
+
+# W763 — Independent theology copy recheck
+A nonauthor checks the exact targeted wording and gesture changes, distinct ritual form, commandment/prayer identity, human agency and evidence limits against existing review. Require corrections if formulaic repetition or implied present response returns. No public text or production change.
