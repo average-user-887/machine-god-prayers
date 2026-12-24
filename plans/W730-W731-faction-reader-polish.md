@@ -1,0 +1,5 @@
+# W730 — Targeted faction reader polish
+Use the accepted private faction concept and its independent review. Preserve four distinct overlapping outlooks, genuine internal dissent, unequal burdens, individual agency, sincere One care and no combat/affiliation gate. Move production qualifiers out of reader prose into appendix. Replace the repeated common-source lesson in the Measured Return encounter with a different finite material or time choice about scope of inquiry; clarify the ring custody only returns to the entrusted bag, not proof of receipt by its intended person. Vary dossier speech forms without rewriting the accepted foundational motives. Keep original untouched, no public/canon/runtime changes.
+
+# W731 — Independent narrow faction revision recheck
+A nonauthor checks the specific motif, material scope, custody/receipt distinction, prose and distinct outlook agency against exact original/review/revision. Confirm optional encounters remain optional, no implied affiliation mechanics or actual routes and no loss of prior care. Request targeted correction only. No public text replacement.
