@@ -1,0 +1,5 @@
+# W652 — Regional character silhouettes and wardrobe studies (source only)
+Plan three distinct characters from contrasting mountain, coastal and inland contexts, with functionally credible recycled textiles, layered garments, hair silhouettes and portable maintenance tools. Preserve the existing character identities and avoid stereotype or copied ceremonial designs. Use front/profile/back references, natural stance and scale, distinct silhouette at gameplay distance and material choices suitable for the pastel-painted world. Plan physical cloth clearances, skin/material boundaries and animation requirements; no actual mesh admission, rendering or game changes.
+
+# W653 — Independent character art and rig readiness review
+A nonauthor reviews the exact references and source evidence for silhouette distinction, cultural inspiration, readability, clothing practicality, consistent style, scale and realistic rig/garment constraints. Require actual posed mesh/skin crossing and visual tests before accepting animated assets. Score with specific examples and correction targets; do not promote source-only concepts to production.
