@@ -1,0 +1,5 @@
+# W694 — Character reference and skin-binding correction (source only)
+Apply the independent source review narrowly: clarify the actual front/back asymmetrical garment panel relationship and profile orientation, show practical accessory attachment, distinguish full pattern edge length from actual sewn split length. Preserve existing identities, reference scale and measured lower torso sections; keep uncertain arm/shoulder sections held. Correct the export comparator so exact node-to-skin association presence, roster and binding are checked, not only unchanged buffers/accessors/matrices/actions. Reproduce the old in-memory missing-binding negative and reject it. No actual mesh or character admission, no modification of existing production assets, no native overlap.
+
+# W695 — Independent source correction review
+A nonauthor rechecks reference clarity, exact scale and role identity, seam labels and source measurements, then replays the concrete missing-binding negative and other existing protected-byte controls. Keep the actual corrected geometry/pose/raster gate separate under W669. Source-only correction does not prove a new mesh is valid. No public release.
