@@ -1,0 +1,9 @@
+# W804 / W805 — Embodied regional expansion, isolated prototype
+
+The Windows Atlas edition is a test-only read-only world record. A detached route rehearsal independently passed its packed boundary and real fault recovery. Neither result is evidence of a current continuous world connection. Move toward a larger playable world instead of indefinitely adding detached checklists.
+
+## W804 author
+In a separate checkout, inspect the exact admitted Atlas parent and detached route package. Choose one plausible physical local transition (landmark approach, no global teleport or fictional intercontinental road); audit scale, clearance, visible sky/terrain and orientation, entrance and return, monotonic route position, nonblocking alternate exploration, independent assets/license. Draft a source-only additive prototype entrance that preserves the existing game's start and current Atlas/controls; if physical compatibility fails, implement a truthful directly launchable isolated region with its own start and return, not a fake connection. The region must be explorable, include a real working route, one environmental observation and one optional engineering discovery, and never require a global countdown. Preserve established historical/geography/technology intent, every prior accepted artifact and existing routes. No generated music; no runtime or native execution until a slot is granted. Provide exact before/after source/package and a concrete native test checklist.
+
+## W805 nonauthor
+Verify independent entrances, genuine ordinary movement/reversal, X-ray/observation ownership if present, keyboard/focus, cold load, collision/camera clipping, optional clue and no false world travel. Actual test once scheduled. Reject any geometry or performance claim unsupported by evidence. Preserve previous Windows build as rollback. No product merge or release without explicit admission.
