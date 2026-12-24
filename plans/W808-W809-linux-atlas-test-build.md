@@ -1,0 +1,7 @@
+# W808 / W809 — Native x86_64 Linux Atlas test artifact
+
+## W808 packaging author
+Use the frozen independently admitted W722 exact PCK and W750 Windows Atlas pairing evidence. Obtain the exact official matching Godot version Linux x86_64 release template (verified upstream/checksum where available), not a Web export. Keep the PCK byte-identical. Package a conventional executable plus adjacent PCK, controls/readme, notices and provenance, test-only label and rollback link. Check ELF architecture, dependencies, launch behavior, executable mode preservation (prefer .tar.gz), PCK directory, exact final re-extract from empty root. Actual native Linux process validation only with explicit shared engine slot; repeat the appropriate W722/W723 independent packed drivers and actual normal launch boundary on the matching executable. If an actual interactive Vulkan-capable desktop is unavailable, state that explicitly: headless execution is not desktop/GPU/Steam Deck compatibility. Do not silently downgrade graphics, modify the stable Windows build, present it as Steam publication, or bundle new music.
+
+## W809 independent check
+Re-extract final exact artifact and verify file mode/digest, executable/pack matching, notices and test-only scope. Independently validate ordinary invocation, application exit, fallback/negative launch and actual route/Atlas where test infrastructure allows. Distinguish source, packed headless process, desktop renderer and user hardware outcomes. No release promotion or public publication without separate approval.
