@@ -1,0 +1,9 @@
+# W896 / W897 — Orla sculpt-source refinement
+
+The private painted turnaround is a concept reference, not a render of W866. W867 accepts the first character's source geometry and role but finds stacked blocky facial pads, bead/spiky hair and stiff cloth. The owner wants humane detailed characters with flowing clothing/hair. Preserve the first mesh and concept separately.
+
+## W896 author
+Create a separate refined original source mesh guided by the new Orla concept: integrated face geometry with believable brow/cheek/nose/jaw and eye sockets (no stacked block pads), smooth continuous braided hair/swept locks (not bead chain), layered asymmetric repaired cloth with shaped drape/hem seams and believable thickness/openings, practical boots, consistent satchel side and continuous strap. Keep adult 1.67m scale and recognizable sage/ochre palette, tactile craft and practical details. Actual inspectable source mesh groups/material IDs, natural body/hand/face proportions, intentional openings, stable ground and future rig/attachments. No claim of rig, cloth/hair animation, rendered quality or true contact from AABBs. Reproducible original geometry and deterministic Blender import/edit recipe, finite/topology/winding/bounds, source-only actual shape comparisons and honest budget. No actual engine, placement, current world or audio. Do not copy the inaccessible earlier generated image; use only the authorized delivered concept.
+
+## W897 independent
+Compare actual source geometry and silhouette with old W866 and delivered concept, assess improved integrated facial/hair/garment geometry, exact distinct practical identity and consistent side, source topology/bounds/intentional openings, not just counts. Actual standard-angle Blender rendering and physical fit/rig/cloth validation later exclusive. No production adoption.
