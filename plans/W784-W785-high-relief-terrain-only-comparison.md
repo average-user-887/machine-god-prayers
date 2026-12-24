@@ -1,0 +1,5 @@
+# W784 — High-relief terrain-only actual render preflight
+Use the frozen W778 high-relief source as a separate edition and the exact existing broad/eye cameras, approved terrain materials/light and protected scale markers. Prepare isolated comparison geometry without any old or alternate foliage, whose support is not transferable. Verify protected coast/relic/pads/plinths and rays, exact coordinate/topology/UV relationships, actual elevation change mask and nonterrain object/camera identity. Stage one bounded matched broad and eye camera pair, not a game world. No engine while another lane owns timing, no production replacement, runtime randomization or GPU claim.
+
+# W785 — Independent high-relief visual review
+After actual matched raster evidence, independently compare original, W736, and W778 terrain-only views at fixed scale; judge mountainous silhouette, layered depth, erosion forms and human reference, and identify any protected-mask plateau artifacts. Terrain morphology and art quality, forest support, traversal and GPU profiling are separate gates. No current-world replacement.
