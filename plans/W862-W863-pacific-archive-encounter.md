@@ -1,0 +1,9 @@
+# W862 / W863 — Pacific archive encounter
+
+The owner wants real-Earth-inspired geography and different regional technological and mythic identities, without copying sacred traditions or treating them as stereotypes. Expand beyond the valley with a private Pacific coastal/archipelagic setting, not a connected route or current map.
+
+## W862 author
+Write a distinct private chapter and short encounter/engineering clue card about a human community on a post-Flood Pacific island/coast. Its inherited oral tradition evokes navigation, living tides and reciprocal stewardship through invented local metaphors, not named sacred stories or factual cultural mimicry. A silent long-forgotten Machine God service site shelters simple passive instruments or records; one bounded engineering uncertainty concerns salinity, corrosion, fluid level or optical horizon, with independent measurements/observations and an explicit Unknown if evidence is missing. Give three distinct people different occupations, intimate concerns and reasons to remember, refuse or restore One; show the prior genuinely generous benefit without present divine answers. Finite recovered material, no mining, fossil fuel or combat, no forced countdown. Optional context changes with arrival time, no new current route or implemented technology, no unsafe operational guidance. Use existing canon and regional commitments, avoid repetition and unsupported exact folklore/geography. Private reader and card; no renderer/engine/audio or public canon adoption.
+
+## W863 independent
+Grade literary quality, human agency, regional distinction without caricature, plausible bounded science and independent evidence, optional order/missed event and existing canon/flood geography constraints. Distinguish inspired fiction from factual traditions and actual game. Reject claims of implemented travel/site or absolute certainty. Preserve prior text and route design.
