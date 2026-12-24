@@ -1,0 +1,9 @@
+# W820 / W821 — First playable valley approach
+
+W806/W807 establish a coherent dry-source corridor and woodland reserve across a large authored landscape. This is not a collider, actual site entrance, foliage placement or connected game world. Move from drawings to a deliberately small but meaningful explorable piece on this exact terrain.
+
+## W820 author
+Produce a separate native 3D source prototype of the first 400 m arrival-to-commons route, using the accepted fixed terrain and actual ground sampling/collision rather than invisible shortcuts or teleporting. Use real scale, recognizable near/far landmarks, a walkable corridor, physically plausible transitions, one independent noncombat interaction that reveals a detail of abandoned engineering, and an ordinary return. Use existing authorized geometry/material assets or simple openly identified proxy fixtures, not a fictional claim of forest placement. Make rest/observation optional, no global countdown. Preserve W806 full region as future plan, blocked coast and no-build exclusions. No current map/Atlas/save mutation, no new audio/music. Preflight true terrain alignment, step/slope/capsule/camera, ground and prop ownership. Freeze exact source + runnable driver, no engine without slot.
+
+## W821 independent
+Inspect and actually traverse the entire first leg in both directions once native slot is available; verify physically continuous collision/ground support, actual camera sightlines, grounded stop, optional observation/return, no accidental cliff or route/permission bypass, stale input and cold start. Compare against source route bounds and determine actual traversed distance; do not infer performance or visual quality from static source. Preserve existing stable previews. Do not silently declare the larger world connected.
