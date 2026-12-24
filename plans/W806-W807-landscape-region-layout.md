@@ -1,0 +1,7 @@
+# W806 / W807 — Monumental region and authored forest layout
+
+## W806 author, static source study
+Keep W796 and prior W601/W624/W736/W778 unchanged. The owner wants grand mountainous terrain, distant landmarks, deep playable forests, native GPU visual fidelity, predefined map rather than runtime random generation. Plan a coherent larger contiguous region using the accepted fixed terrain: a broad valley, ridge line, river/coast, inhabited site, clean foreground silhouette, three progressively revealing viewpoints and a reachable engineering site. Specify terrain dimensions in real units, relief and sightlines, plausible grades/route distances, noncombat traversal, hidden cache, old technology overgrown by vegetation, separation from wet/protected/no-build ground. Create one separate source layout/reference with conservative deterministic forest zone boundaries, collision/occlusion candidate criteria, baked seed and asset-license record. No claim of actual mesh contact, foliage placement, perceptual detail, GPU performance or current-world connection. Avoid minting another whole terrain if a valid prior source can be reused. No engine until explicit slot.
+
+## W807 nonauthor
+Check exact base custody, deterministic boundaries, route rise/clearance and all blocked/salt/protected exclusions. Audit topological connectivity, meaningful scale and asymmetrical natural presentation; reject flat miniature or false geography. Actual raster/GPU and playable testing later, not inferred from source statistics. Preserve old build and art. No release adoption.
