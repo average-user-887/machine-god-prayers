@@ -1,0 +1,5 @@
+# W702 — Targeted polar story revision
+Use the independently reviewed private polar chapter. Preserve its distinct sensory culture, animal imagery, imperfect apology, yellow house and genuine prior care. Seed the wider-aid character earlier and show a believable distant cost without disclosing inaccessible truth; preserve uncertainty about particular historical actions. Give the reader an actual voluntary finite decision and the traveler an enacted carry-home choice rather than a checklist. Trim repeated afternoon beats and technical qualifications in the prose, retaining separate implementation gates and optional branches in the appendix. No actual region, route, hazardous operation, audio or public change.
+
+# W703 — Independent polar revision recheck
+A nonauthor compares exact original, review and revised version. Check agency, consequential costs, evidence limits, distinctive environment, cadence, pacing and restrained pathos, with concrete textual anchors. Confirm optional events remain optional and no implemented region or services implied. Request targeted correction if needed, not generalized rewrites. No production or public replacement.
