@@ -1,0 +1,5 @@
+# W648 — Existing environmental audio staging (source/custody only)
+Inventory exact already-authorized nonmusical environmental assets that could be placed in the sonic restoration design. Separate dry/processed references, narration, machine cues and unresolved output-rights items. Map them to future zone, distance and loop-state contracts without generating new audio, reconstructing missing material or publishing any asset. Preserve original bytes and record source/processed relationship, loop boundaries if existing, and intended player controls. Mark missing effects honestly.
+
+# W649 — Independent ambient listening and integration gate
+A nonauthor reviews only rights-cleared authorized assets, verifies audible natural versus machinery character, false clipping/seam/level and spatial transition risks, and checks corresponding visual cues and user controls. Actual asset listening, measured audio and actual native spatial verification are distinct gates; no production changes or music generation. For missing sounds, wait for the separately admitted nonmusical generator or authorized original material.
