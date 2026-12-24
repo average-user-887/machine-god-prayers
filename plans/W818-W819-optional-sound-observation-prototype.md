@@ -1,0 +1,9 @@
+# W818 / W819 — Optional environmental sound observation prototype
+
+Use only the six exact existing authorized nonmusical assets from W800. Sound should reveal information about old machines and landscape, not become a mandatory barrier. Preserve W765 sample-exact transition HOLD and the independent mixed-chain measurements.
+
+## W818 author
+Create a separate playable acoustic observation fixture in the existing isolated audio sandbox, not current-world integration. Give one machine/environmental source an inspectable state and visible diagnostic alongside physically distinct near/far/covered observations from fixed existing assets. Use matched comparisons and explicit fresh ownership/selection; a player can reach the same bounded clue without hearing. No invented musical composition, speech, new audio generation, location claims or subjective spatial accuracy. Include an ordinary enter/observe/compare/leave flow with deliberate observation; mute/close and no duplicate held input, source/session ownership and restoration; guard rapid focus/cold exit. Prevent stale, overlapping or unmatched observations from being silently scored. Prepare an independently runnable actual engine driver and exact source/package freeze, but no engine, host or GPU until explicit slot. If implementation cannot support meaningful matched comparison without falsely closing the existing transition HOLD, keep the clue a separate truthful local observation and document the limitation.
+
+## W819 independent
+Verify existing asset custody, nonmusical nature and notices, actual ordinary flow and accessible alternative, genuine adverse incorrect context or stale input, repeated cold/focus, measured envelope/zero/ownership gates and no affected ancestor source. Preserve strict sample-exact/source isolation HOLD absent new evidence; actual audible quality and native GPU/site integration remain separate. No release adoption.
