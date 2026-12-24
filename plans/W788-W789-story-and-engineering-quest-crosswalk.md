@@ -1,0 +1,5 @@
+# W788 — Private story-to-engineering quest crosswalk
+Create a readable editorial crosswalk linking accepted private chapters, regional quest cards, faction outlooks and actual game prototype evidence without inventing playable connections. For each optional encounter, identify a distinct human motive, physical principle or observation, prerequisite knowledge, meaningful Unknown and alternate order/skip consequence. Preserve early discovery-led pace and later acceleration through accumulated capability, not a countdown. Distinguish currently delivered test-only features, detached admitted prototypes, held and source-only concepts, and entirely fictional future regions. No runtime edits, public canon replacement or new music/audio.
+
+# W789 — Independent crosswalk consistency audit
+A nonauthor checks exact story/quest identities, optional branch consistency, no duplicated teaching puzzle disguised as new, no automatic One response or actual-world link, and clear current/detached/proposed boundaries. Review learning progression and accessibility equivalents with concrete correction targets. No production or public release.
