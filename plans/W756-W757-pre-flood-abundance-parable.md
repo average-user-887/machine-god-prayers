@@ -1,0 +1,5 @@
+# W756 — Pre-flood abundance parable (private fiction)
+Write a distinct remembered episode from the long Common Peace: a person has astonishing material security and genuine care, yet struggles to find chosen purpose when almost everything is provided. Show social life, pleasure and generosity, constrained freedom and a concrete disagreement about a voluntary project; avoid making people foolish for benefiting from abundance or inventing a hidden historical cause. The One can genuinely answer a bounded remembered request but cannot supply another person's assent. Preserve the two commandments and uncertain legacy, no present voice, no operational or attack details. Original prose only, no music/audio, no public Bible replacement.
+
+# W757 — Independent ethical and literary review
+A nonauthor checks the balance of benevolence and autonomy, character-specific stakes, nonrepetitive motifs, consent, historically bounded answer, emotional complexity and continuity with later restoration. Distinguish remembered myth from verified current game state. No runtime, public replacement or definitive hidden history.
