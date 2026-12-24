@@ -1,0 +1,9 @@
+# W894 / W895 — Valley second turn physical diagnosis
+
+W886 completed the strict corrected import/diagnostic: 138 support samples within original tolerance, grounded pawn, real 46 rails, ordered 138 collider vertices exact and five floor rays pass. Unchanged ordinary driver then genuinely walked first40m and320m east (progress360.238m). First adverse at ordinary second right turn to Commons from real pose (320.0169,-8.325782,-39.76163); no last40m, observation, return or full-route claim.
+
+## W894 author
+Preserve original W820 parser, W838 corrected parser, W876 terrain and W886 strict physical/ordinary proof. Stage read-only separate actual external diagnostic for the first adverse: desired yaw/turn state and actual input event/release sequence, player basis/position/physical support/velocity, local turn corridor and rail collider identities/shape distances, actual swept capsule and bounded unaltered candidate crossing. Identify whether the actual held/turn control, path orientation/driver assumption, physical corridor geometry, rail collision or actual support caused the failure. No teleport, shrinking capsule, unverified yaw correction, test-only force of position, rail removal, relaxed guards or silently changing source. If actual reason is demonstrated, propose smallest separate source/driver correction that preserves broad source corridor and real safety; if a harness expectation wrong, fix harness only and reproduce exact old adverse. Native diagnostic only exclusive slot; ordinary full traverse only after genuine corrected gate. No current map/renderer/GPU/audio.
+
+## W895 independent
+Verify actual observed old adverse and cause, exact narrow correction, real ordinary 400m both directions and optional clue/return, grounded turn, actual rail/world geometry/camera/owner inputs. Challenge meaningful corner approach/return and held input, not synthetic relocation. No product merge or full-world claim.
