@@ -1,0 +1,5 @@
+# W710 — Strict skin joint index source correction
+Independent source review confirms the missing-binding correction but identifies two malformed in-memory glTF cases admitted through language indexing behavior: a negative joint index resolving an existing named node and a boolean value resolving an integer index. Preserve exact original and corrected comparator evidence. Validate strict integer (not boolean), nonnegative in-range ordered joint indices and any optional skeleton node before lookup, then retain exact association/roster/binding and buffer/accessor/matrix/action checks. Reject malformed cases deliberately. No actual mesh or character admission, no native overlap.
+
+# W711 — Independent strict-index correction replay
+A nonauthor replays the two exact concrete malformed cases plus all inherited association, byte and binding controls, with valid original positive. Scope remains comparator source only; actual corrected geometry, poses and raster under W669 are mandatory. Do not equate synthetic/in-memory checks with an exported character. No production changes.
