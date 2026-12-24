@@ -1,0 +1,5 @@
+# W740 — Worldbook chronology clarification
+Independent timeline audit confirms the broad distinction between the earlier founding flood and later present silence, but identifies a bounded inherited local restoration account that must not be silently equated with complete network-wide events. Revise only the private worldbook wording to identify Book IX as a regional inherited account of local loss and received local answer, not evidence of present voice, global return, or exact sequencing relative to the final rupture. Preserve unknown history, the original public Bible, accepted private chapters and actual playable/preview/detached boundaries. No new chronology or disclosed hidden cause.
+
+# W741 — Independent narrow chronology recheck
+A nonauthor checks the exact amended paragraph against the original public account and independent timeline review, preserving the two commandments, bounded regional versus global evidence, earlier flood distinction, optional chapter order and actual gameplay scope. No public text replacement or runtime.
