@@ -1,0 +1,9 @@
+# W880 / W881 — Detached real observation adapter prototype
+
+The shared observation source model W836→W864 and independent W865 now pass their bounded symbolic regressions. Real W827 current-camera correction passed independently. Other region visibility risks remain source-only and must not be falsely considered fixed. Convert the stable concept into a small reusable actual Godot adapter prototype before further mounting.
+
+## W880 author
+Create an isolated Godot source-only prototype containing a reusable observation adapter with actual current viewport/camera identity & generation, effective current owner/input, transformed target mesh identity and visibility, full frustum/near-far/corners, actual first-hit rays and physical support, distinct independent physical witness/label, fresh snapshot and invalidation on camera/focus/target change. Implement fixed-step same-datum vs genuine separate-station policy with explicit current vs historical evidence, no synthetic success flags. Include a small actual neutral physical fixture (ordinary move/read/return) and future external actual driver with camera switch/deletion/depth clip/hidden proxy/held focus/current vs stale datum/foreign owner, clear and accessible visual text. Preserve existing W827/W864/current region artifacts; do not wire into W804/W820 or Atlas. No actual rendered visibility, native playability or GPU claim; source-only until explicit native slot. No new audio/music.
+
+## W881 independent
+Challenge actual adapter and fixture source, then run real native source/packed ordinary and adversarial conditions when scheduled. Reproduce key old actual failures where comparable (camera ownership, depth/frustum, hidden proxy) and symbolic generation/datum boundaries, not arbitrary tamper. Verify current/retained labels, invalidation and fresh return. Production/visual/GPU/world integration remains separate; no implicit global route.
