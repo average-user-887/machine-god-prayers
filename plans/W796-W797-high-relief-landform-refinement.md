@@ -1,0 +1,5 @@
+# W796 — Natural high-relief shape refinement (separate source edition)
+The actual high-relief eye view improves vertical scale substantially but sharp needle/fin spires and smooth untextured slopes remain artificial. Study a separate fixed offline refinement that preserves the stronger major silhouettes and valley depth while softening excessive needle peaks and adding coherent erosional transitions. Keep exact W786 original continuous shoreline, protected landmarks/plinths/pads/rays, camera and world coordinate/scale; document changed vertices, slopes and protected mask. No current-world replacement, runtime randomization, fake scale props, or alternate foliage transfer. Source-only correction, matched actual views later.
+
+# W797 — Independent refined morphology gate
+A nonauthor checks exact original/previous/new source, continuous sea-level contour and protected geometry, actual elevation/horizon change and no-build masks. Require actual matched human-height and broad raster to judge natural ruggedness and monumental scale, retaining foreground/material/forest limitations separately. No gameplay or GPU admission from source checks.
